@@ -11,6 +11,8 @@ const compat = new FlatCompat({
 
 const eslintConfig = [
   ...compat.extends("next/core-web-vitals", "next/typescript"),
+  // Prettier와 충돌하는 ESLint 규칙 비활성화
+  ...compat.extends("prettier"),
 ];
 
 export default eslintConfig;
